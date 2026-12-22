@@ -23,7 +23,10 @@ jobs:
 
   worker:
     name: Worker (Express + Playwright)
-    runs-on: ubuntu-latest
+    # Fijo en 24.04: `ubuntu-latest` ya es 26.04 y Playwright 1.60 no instala
+    # Chromium ahí. Volver a `latest` cuando se suba Playwright a una versión que
+    # lo soporte.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: worker
