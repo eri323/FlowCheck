@@ -93,7 +93,6 @@ const formularioDataSchema = z.object({
 });
 export type FormularioData = z.infer<typeof formularioDataSchema>;
 
-
 const baseFields = {
   target_url: httpUrlSchema,
   prompt: extraPromptSchema,

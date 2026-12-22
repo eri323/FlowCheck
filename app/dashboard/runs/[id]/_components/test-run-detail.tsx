@@ -457,7 +457,6 @@ export function TestRunDetail({
               </Card>
             )
           ) : null}
-
         </>
       ) : null}
 

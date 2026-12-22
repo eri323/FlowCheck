@@ -241,7 +241,9 @@ export function classifyQuotaError(error: unknown): QuotaErrorInfo {
     : undefined;
   // Default seguro a "transient": ante un 429 ambiguo conviene reintentar
   // (barato) antes que rendirse como si fuera la cuota diaria.
-  const kind: QuotaErrorKind = DAILY_QUOTA_RE.test(text) ? "daily" : "transient";
+  const kind: QuotaErrorKind = DAILY_QUOTA_RE.test(text)
+    ? "daily"
+    : "transient";
   return { kind, retryDelaySeconds };
 }
 
@@ -320,9 +322,8 @@ export async function generateTestPlan(
   const ai = new GoogleGenAI({ apiKey });
   const userMessage = buildUserMessage(input);
 
-  let response: Awaited<
-    ReturnType<typeof ai.models.generateContent>
-  > | null = null;
+  let response: Awaited<ReturnType<typeof ai.models.generateContent>> | null =
+    null;
   for (let attempt = 1; attempt <= MAX_GEMINI_ATTEMPTS; attempt++) {
     try {
       response = await ai.models.generateContent({

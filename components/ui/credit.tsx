@@ -2,7 +2,11 @@ import { cn } from "@/lib/cn";
 
 const PORTFOLIO_URL = "https://portfolio-phi-self-50.vercel.app/";
 
-export function Credit({ className }: { className?: string }): React.JSX.Element {
+export function Credit({
+  className,
+}: {
+  className?: string;
+}): React.JSX.Element {
   return (
     <p className={cn("text-faint text-xs", className)}>
       Desarrollado por{" "}

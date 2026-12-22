@@ -664,39 +664,36 @@ export function NewTestRunForm(): React.JSX.Element {
   );
 }
 
-const SECURE_TYPES = new Set<TestType>([
-  "login",
-  "registro",
-  "formulario",
-]);
+const SECURE_TYPES = new Set<TestType>(["login", "registro", "formulario"]);
 
-const EXAMPLES: Record<TestType, { url: string; site: string; data: string }> = {
-  login: {
-    url: "https://www.saucedemo.com/",
-    site: "saucedemo.com",
-    data: "usuario standard_user · clave secret_sauce",
-  },
-  registro: {
-    url: "https://practice.expandtesting.com/notes/app/register",
-    site: "practice.expandtesting.com",
-    data: "Test User · Password123 (email único en cada uso)",
-  },
-  busqueda: {
-    url: "https://www.scrapethissite.com/pages/forms/",
-    site: "scrapethissite.com",
-    data: 'busca "Boston"',
-  },
-  navegacion: {
-    url: "https://automationexercise.com/",
-    site: "automationexercise.com",
-    data: "smoke test del inicio (sin datos)",
-  },
-  formulario: {
-    url: "https://www.selenium.dev/selenium/web/web-form.html",
-    site: "selenium.dev",
-    data: "Text input, Textarea y Password de ejemplo",
-  },
-};
+const EXAMPLES: Record<TestType, { url: string; site: string; data: string }> =
+  {
+    login: {
+      url: "https://www.saucedemo.com/",
+      site: "saucedemo.com",
+      data: "usuario standard_user · clave secret_sauce",
+    },
+    registro: {
+      url: "https://practice.expandtesting.com/notes/app/register",
+      site: "practice.expandtesting.com",
+      data: "Test User · Password123 (email único en cada uso)",
+    },
+    busqueda: {
+      url: "https://www.scrapethissite.com/pages/forms/",
+      site: "scrapethissite.com",
+      data: 'busca "Boston"',
+    },
+    navegacion: {
+      url: "https://automationexercise.com/",
+      site: "automationexercise.com",
+      data: "smoke test del inicio (sin datos)",
+    },
+    formulario: {
+      url: "https://www.selenium.dev/selenium/web/web-form.html",
+      site: "selenium.dev",
+      data: "Text input, Textarea y Password de ejemplo",
+    },
+  };
 
 const DYNAMIC_TITLE: Record<TestType, string> = {
   login: "Credenciales",

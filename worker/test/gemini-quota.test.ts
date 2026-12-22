@@ -14,7 +14,10 @@ function daily429(retryDelay?: string): { status: number; message: string } {
   };
 }
 
-function perMinute429(retryDelay?: string): { status: number; message: string } {
+function perMinute429(retryDelay?: string): {
+  status: number;
+  message: string;
+} {
   const retry = retryDelay
     ? `,{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"${retryDelay}"}`
     : "";
@@ -57,7 +60,9 @@ describe("classifyQuotaError", () => {
   });
 
   it("omite retryDelaySeconds cuando no está presente", () => {
-    expect(classifyQuotaError(perMinute429()).retryDelaySeconds).toBeUndefined();
+    expect(
+      classifyQuotaError(perMinute429()).retryDelaySeconds,
+    ).toBeUndefined();
   });
 
   it("lee el message aunque venga como Error real", () => {

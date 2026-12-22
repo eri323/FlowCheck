@@ -21,7 +21,7 @@ export function SplitAuthLayout({
   return (
     <div className="relative grid min-h-dvh lg:grid-cols-2">
       {/* Panel de pitch */}
-      <section className="relative hidden flex-col justify-between overflow-hidden border-r border-border px-10 py-10 lg:flex">
+      <section className="border-border relative hidden flex-col justify-between overflow-hidden border-r px-10 py-10 lg:flex">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 opacity-50 dark:opacity-35"
@@ -62,7 +62,10 @@ export function SplitAuthLayout({
           </p>
           <ul className="mt-7 flex flex-col gap-3">
             {KEY_POINTS.map((point) => (
-              <li key={point} className="text-muted flex items-start gap-3 text-sm">
+              <li
+                key={point}
+                className="text-muted flex items-start gap-3 text-sm"
+              >
                 <span className="bg-accent-subtle text-accent-text mt-px grid size-5 shrink-0 place-items-center rounded-full">
                   <Check size={12} />
                 </span>

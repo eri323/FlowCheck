@@ -25,7 +25,6 @@ Equivalente real: [Testim.io](https://testim.io), [Mabl](https://mabl.com),
 [Reflect.run](https://reflect.run) — pero construido desde cero como
 proyecto de portafolio.
 
-
 ## Stack
 
 | Capa            | Tecnología                                                                    |
